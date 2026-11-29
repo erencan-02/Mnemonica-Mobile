@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- A playing card with a spade, in the web app's green (#2e8555). Transparent around the card:
+       @capacitor/assets puts it on the icon and splash background colours given in package.json. -->
+  <g transform="rotate(-8 512 512)">
+    <rect x="282" y="172" width="460" height="680" rx="48" fill="#ffffff" stroke="#2e8555" stroke-width="28"/>
+    <path fill="#2e8555" d="M512 330c-40 70-150 130-150 225 0 60 46 100 100 100 22 0 40-6 50-14-8 50-30 85-62 110h124c-32-25-54-60-62-110 10 8 28 14 50 14 54 0 100-40 100-100 0-95-110-155-150-225z"/>
+  </g>
+</svg>

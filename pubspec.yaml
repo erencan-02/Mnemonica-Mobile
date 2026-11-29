@@ -1,0 +1,60 @@
+name: mnemonica
+description: "Learn a memorized deck such as Juan Tamariz's Mnemonica."
+publish_to: 'none'
+
+# Set by release-please on each release (major.minor.patch); the build number (+n) is set by CI.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+  # The Flutter version this app is built with, locally and in CI (flutter-version-file).
+  flutter: 3.50.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  audioplayers: ^6.8.1
+  flutter_tts: ^4.2.5
+  package_info_plus: ^10.2.2
+  shared_preferences: ^2.5.6
+  speech_to_text: ^7.5.0
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.4
+  flutter_lints: ^6.0.0
+  flutter_native_splash: ^2.4.8
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/cards/
+    - assets/sounds/
+    - assets/icon/icon.png
+
+# App icons (from tool/render_icons.mjs): dart run flutter_launcher_icons
+flutter_launcher_icons:
+  image_path: assets/icon/icon.png
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  adaptive_icon_background: "#2e8555"
+  adaptive_icon_foreground: assets/icon/icon-foreground.png
+  web:
+    generate: true
+    background_color: "#ffffff"
+    theme_color: "#2e8555"
+
+# Splash screens: dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#ffffff"
+  color_dark: "#1b1b1d"
+  image: assets/icon/splash.png
+  android_12:
+    color: "#ffffff"
+    color_dark: "#1b1b1d"
+    image: assets/icon/splash.png
+  web: false
