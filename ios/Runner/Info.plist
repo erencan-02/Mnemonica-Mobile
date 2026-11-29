@@ -15,7 +15,13 @@
 		<key>CFBundleInfoDictionaryVersion</key>
 		<string>6.0</string>
 		<key>CFBundleName</key>
-		<string>mnemonica</string>
+		<string>Mnemonica</string>
+		<key>NSMicrophoneUsageDescription</key>
+		<string>Voice answers: say your answer out loud instead of typing or tapping it.</string>
+		<key>NSSpeechRecognitionUsageDescription</key>
+		<string>Voice answers: your spoken answer is turned into text to check it.</string>
+		<key>ITSAppUsesNonExemptEncryption</key>
+		<false/>
 		<key>CFBundlePackageType</key>
 		<string>APPL</string>
 		<key>CFBundleShortVersionString</key>
