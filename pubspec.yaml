@@ -3,7 +3,7 @@ description: "Learn a memorized deck such as Juan Tamariz's Mnemonica."
 publish_to: 'none'
 
 # Set by release-please on each release (major.minor.patch); the build number (+n) is set by CI.
-version: 1.0.0+1
+version: 1.0.0+2
 
 environment:
   sdk: ^3.14.0
